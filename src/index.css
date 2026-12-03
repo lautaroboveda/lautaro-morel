@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-hacker: "Rubik Glitch", "Orbitron", ui-monospace, monospace;
+  --font-display: "Orbitron", "Share Tech Mono", ui-monospace, monospace;
+  --font-sans: "Share Tech Mono", "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", "Share Tech Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    background-color: #030704;
+    color: #e2fbe8;
+    font-family: var(--font-sans);
+    letter-spacing: 0.015em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #030704;
+    background-image:
+      linear-gradient(rgba(0, 255, 102, 0.035) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0, 255, 102, 0.035) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-hacker {
+    font-family: var(--font-hacker);
+  }
+
+  *:focus-visible {
+    outline: 2px solid #00ff66;
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Folio Deal Room",
+  "description": "Client project deal-room portal connected to Google Drive that organizes deliverables, decks, and specs into a searchable visual hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
